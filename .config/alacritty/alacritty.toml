@@ -1,0 +1,18 @@
+
+[window]
+opacity = 0.9
+
+[window.padding]
+x = 25
+y = 20
+
+[font]
+size = 16.0
+
+[font.normal]
+family = "Firacode Nerd Font"
+style = "Medium"
+
+[general]
+live_config_reload = true
+
